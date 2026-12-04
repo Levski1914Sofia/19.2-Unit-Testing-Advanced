@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "NUNIT Test Project (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "NUNIT Test Project (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
